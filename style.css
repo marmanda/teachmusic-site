@@ -19,7 +19,12 @@
 /* Reset e tipografia */
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:.875rem;line-height:1.6;color:var(--inchiostro);background-color:var(--sfondo)}
-h1,h2,h3{font-family: "IBM Plex Sans", Arial, sans-serif;,serif;font-weight:600;line-height:1.2;color:var(--inchiostro)}
+h1,h2,h3 {
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--inchiostro);
+}
 h1{font-size:1.6rem}h2{font-size:1.25rem;margin-bottom:.6rem}h3{font-size:1rem}
 p{margin-top:12px;font-size:.875rem;color:var(--inchiostro);max-width:120ch}
 .container a{color:var(--accento);text-underline-offset:3px}
@@ -28,9 +33,50 @@ h1, h2, h3 {
   letter-spacing: 0.01em;
 }
 
+.hero-testo {
+  position: relative;
+  min-height: 350px;
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-testo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("./img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(2px) brightness(0.75);
+  z-index: 0;
+}
+
+.hero-testo > * {
+  position: relative;
+  z-index: 1;
+}
+
+
 .hero-testo h1 {
-  font-weight: 500;
-  letter-spacing: 0.04em;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero-testo h2 {
+  c*lor: var(--accent*);
+  text-shadow: 0 2px 6px rgba(0* 0, 0, 0.5);
+}
+
+.hero-testo a.bottone {
+  color: #ffffff;
+  border-color: #ffffff;
 }
 
 /* Header e menu */
@@ -48,18 +94,43 @@ header{background:var(--sfondo);border-bottom:none;padding:20px 0 0}
 }
 
 .logo img {
-  width: 55px;
-  height: 55px;
+  display: block;
+  width: 70px;
+  height: 70px;
+  max-width: none;
   object-fit: contain;
   flex-shrink: 0;
 }
 
-header::after{content:'';display:block;height:25px;max-width:960px;margin:6px auto 0;background-image:linear-gradient(to bottom,var(--linea) 1px,transparent 1px);background-size:100% 6px}
-.nav{display:flex;gap:24px}.nav a{padding:6px 0;font-size:.8rem;font-weight:500;color:var(--secondario);text-decoration:none;border-bottom:2px solid transparent}
-.nav a:hover{color:var(--inchiostro)}.nav a.active{color:var(--accento);border-bottom-color:var(--accento)}
-.dropdown{position:relative}.dropdown-content{display:none;position:absolute;top:100%;left:0;min-width:220px;background:var(--sfondo);box-shadow:0 4px 12px rgba(0,0,0,.15);z-index:1000}
-.nav .dropdown-content a{display:block;padding:9px 15px;font-weight:400;color:var(--inchiostro);text-decoration:none;border-bottom:none}
-.dropdown-content a:hover{background-color:var(--tenue)}.dropdown:hover .dropdown-content{display:block}
+header::after {
+  display: none;
+}
+
+/* Menu di navigazione */
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav a {
+  padding: 6px 0;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--secondario);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.nav a:hover {
+  color: var(--inchiostro);
+}
+
+.nav a.active {
+  color: var(--accento);
+  border-bottom-color: var(--accento);
+}
 
 /* Layout e separatori */
 .container{max-width:1000px;margin:40px auto;padding:0 20px;display:flex;flex-direction:column;gap:24px}
@@ -120,7 +191,11 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 .skies-frame{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.15)}.skies-frame iframe{width:100%;height:100%;border:none}
 
 /* TeAch Music: home, eventi e blog */
-.hero-testo{text-align:center;padding:32px 0 8px}.hero-testo h1{font-size:2.6rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:.4rem}.hero-testo h2{font-size:1.3rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accento);margin-bottom:1.2rem}
+.hero-testo {
+  text-align: center;
+}
+.hero-testo h1{font-size:2.6rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:.4rem}
+.hero-testo h2{font-size:1.3rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accento);margin-bottom:1.2rem}
 .intro-associazione h2{font-size:1.35rem;line-height:1.4}.intro-associazione p{max-width:80ch}
 .hero-testo a.bottone{margin-top:4px}.project a.bottone{margin-top:12px}.scheda h3 a{color:inherit;text-decoration:none}.scheda h3 a:hover{color:var(--accento)}
 .eventi .scheda{background:var(--tenue);padding:18px 20px;border-top:3px solid var(--accento)}.evento .data{margin:0;font-weight:500;color:var(--accento)}.evento h3{margin-top:6px}.evento .luogo{margin-top:4px;font-size:.8rem;color:var(--secondario)}
