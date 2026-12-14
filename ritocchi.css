@@ -1,0 +1,821 @@
+
+/* =====================================================================
+   FONT OSPITATI SUL SITO (nessuna richiesta a Google)
+   Fraunces e IBM Plex Sans, licenza SIL Open Font License 1.1.
+   I file stanno nella cartella fonts/ accanto a questo CSS.
+===================================================================== */
+
+/* Fraunces (titoli): font variabile, pesi 100-900 e asse opsz */
+@font-face {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url("fonts/fraunces-latin-ext-opsz-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+    font-family: "Fraunces";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url("fonts/fraunces-latin-opsz-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* IBM Plex Sans (testo): pesi 400 e 500 */
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    src: url("fonts/ibm-plex-sans-latin-ext-400-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 500;
+    src: url("fonts/ibm-plex-sans-latin-ext-500-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+    font-family: "IBM Plex Sans";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 500;
+    src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* =====================================================================
+   RITOCCHI - mmandanici.it
+   Da caricare DOPO il CSS originale (style.css).
+   Per tornare indietro basta togliere la riga <link> di questo file.
+
+   INDICE
+    1. Colori
+    2. Base e tipografia
+    3. Struttura della pagina e linee separatrici
+    4. Intestazione e pentagramma
+    5. Menu
+    6. Fascia con immagine (hero)
+    7. Home - intro (titolo + link)
+    8. Home - libri
+    9. Home - striscia TeAch Music
+   10. Home - tre schede
+   11. Bottone
+   12. Tabelle
+   13. Piè di pagina
+   14. Mobile (tutte le regole per schermi stretti)
+===================================================================== */
+
+
+/* =====================================================================
+   1. COLORI  (cambiali qui e cambiano in tutto il sito)
+===================================================================== */
+
+:root {
+--inchiostro: #eceff3;
+--secondario: #b4bfcb;
+--accento:    #8fc7ff;
+--linea:      #4a5766;
+--tenue:      #2b3643;
+--sfondo:     #1f2833;
+}
+
+
+/* =====================================================================
+   2. BASE E TIPOGRAFIA
+===================================================================== */
+
+body {
+    font-family: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--inchiostro);
+    background-color: var(--sfondo);
+
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--inchiostro);
+}
+
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.25rem; margin-bottom: 0.6rem; }
+h3 { font-size: 1rem; }
+
+p {
+    font-size: 0.875rem;
+    color: var(--inchiostro);
+    max-width: 120ch;
+}
+
+.container a {
+    color: var(--accento);
+    text-underline-offset: 3px;
+}
+
+
+/* =====================================================================
+   3. STRUTTURA DELLA PAGINA E LINEE SEPARATRICI
+===================================================================== */
+
+/* Distanza tra un blocco e il successivo (era 40px) */
+.container {
+    gap: 24px;
+}
+
+/* Linea semplice tra le sezioni: <hr> */
+hr {
+    margin: 0;
+    border: none;
+    border-top: 1px solid var(--linea);
+}
+
+/* Linea a pentagramma: <hr class="pentagramma"> */
+hr.pentagramma {
+    height: 25px;
+    border: none;
+    background-image: linear-gradient(to bottom, var(--linea) 1px, transparent 1px);
+    background-size: 100% 6px;
+}
+
+
+/* =====================================================================
+   4. INTESTAZIONE E PENTAGRAMMA
+===================================================================== */
+
+header {
+    background-color: var(--sfondo);
+
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Il nome in alto a sinistra */
+.logo a {
+    display: block;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--inchiostro);
+    text-decoration: none;
+}
+
+/* Le cinque linee sotto l'intestazione */
+header::after {
+    content: "";
+    display: block;
+    height: 25px;
+    margin-top: 6px;
+    background-image: linear-gradient(to bottom, var(--linea) 1px, transparent 1px);
+    background-size: 100% 6px;
+}
+
+
+/* =====================================================================
+   5. MENU
+===================================================================== */
+
+.nav a {
+    padding: 6px 0;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--secondario);
+    border-bottom: 2px solid transparent;
+}
+
+.nav a:hover {
+    color: var(--inchiostro);
+}
+
+/* Voce della pagina in cui ci si trova */
+.nav a.active {
+    color: var(--accento);
+    border-bottom-color: var(--accento);
+}
+
+/* Sottomenu */
+.nav .dropdown-content a {
+    padding: 9px 15px;
+    font-weight: 400;
+    color: var(--inchiostro);
+    border-bottom: none;
+}
+
+
+/* =====================================================================
+   6. FASCIA CON IMMAGINE (hero)
+===================================================================== */
+
+.hero img {
+    height: 80px;
+}
+
+
+/* =====================================================================
+   7. HOME - INTRO (titolo a sinistra, link a destra)
+===================================================================== */
+
+.intro {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.intro-titolo,
+.intro-link {
+    width: 50%;
+}
+
+.intro-link p:first-child {
+    margin-top: 0;
+}
+
+
+/* =====================================================================
+   8. HOME - LIBRI (testo + due copertine sulla stessa riga)
+===================================================================== */
+
+.libri {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.libri-testo {
+    flex: 1;
+}
+
+.libro {
+    flex: none;
+    margin: 0;
+}
+
+/* Stessa altezza per le due copertine (cambia 240px per ingrandire/ridurre) */
+.libro img {
+    display: block;
+    height: 240px;
+    width: auto;
+}
+
+.libro figcaption {
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+
+/* =====================================================================
+   9. HOME - STRISCIA TEACH MUSIC (logo a sinistra, testo a destra)
+===================================================================== */
+
+.project {
+    align-items: center;
+    gap: 28px;
+    /* Per uno sfondo leggero, togli i commenti alle due righe seguenti:*/
+    background: var(--tenue);
+    padding: 16px 24px; 
+}
+
+.left-col {
+    width: 22%;
+    margin-top: 0;
+    text-align: center;
+}
+
+.left-col img {
+    display: block;
+    width: 100%;
+    max-width: 150px;   /* dimensione del logo */
+    height: auto;
+    margin: 0 auto;
+}
+
+.right-col {
+    width: 78%;
+}
+
+.right-col h3,
+.right-col p {
+    margin-top: 0;
+}
+
+.right-col p {
+    margin-top: 6px;
+}
+
+
+/* =====================================================================
+   10. HOME - TRE SCHEDE (immagine, titolo, testo, bottone)
+===================================================================== */
+
+.tre-colonne {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.scheda {
+    min-width: 0;
+}
+
+.scheda img {
+    display: block;
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+}
+.scheda {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.scheda h3 {
+    margin-top: 12px;
+}
+
+.scheda p {
+    flex: 1;              /* occupa lo spazio libero e spinge il link in basso */
+}
+
+.scheda a {
+    margin-top: 12px;
+}
+
+
+/* =====================================================================
+   11. BOTTONE  (<a href="..." class="bottone">)
+===================================================================== */
+
+.container a.bottone {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--accento);
+    text-decoration: none;
+    border: 1px solid var(--accento);
+    border-radius: 3px;
+}
+
+.container a.bottone:hover {
+    background-color: var(--accento);
+    color: #ffffff;
+}
+
+/* Due o più bottoni affiancati e centrati: <div class="bottoni"> */
+.container .bottoni {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.container .bottoni a.bottone {
+    flex: none;
+    margin-top: 0;
+    min-width: 200px;
+    text-align: center;
+}
+
+
+/* =====================================================================
+   12. TABELLE
+===================================================================== */
+
+.tool-table {
+    font-size: 0.825rem;
+}
+
+
+/* =====================================================================
+   13. PIÈ DI PAGINA
+===================================================================== */
+
+footer {
+    background: var(--tenue);
+    border-top: 1px solid var(--linea);
+}
+
+.footer-container p {
+    font-size: 0.75rem;
+    color: var(--secondario);
+}
+
+
+/* =====================================================================
+   14. MOBILE  (schermi fino a 768px)
+===================================================================== */
+
+@media (max-width: 768px) {
+
+    /* tipografia */
+    h1 { font-size: 1.4rem; }
+    h2 { font-size: 1.15rem; }
+
+    .logo a {
+        font-size: 1.35rem;
+    }
+
+    /* intro: titolo sopra, link sotto */
+    .intro {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .intro-titolo,
+    .intro-link {
+        width: 100%;
+    }
+
+    /* libri: testo sopra, copertine affiancate sotto */
+    .libri {
+        flex-wrap: wrap;
+    }
+
+    .libri-testo {
+        flex: none;
+        width: 100%;
+    }
+
+    .libro img {
+        height: 160px;
+    }
+
+    /* striscia TeAch Music: logo sopra, testo sotto */
+    .left-col,
+    .right-col {
+        width: 100%;
+    }
+
+    .tre-colonne {
+    grid-template-columns: 1fr;
+}
+}
+
+/* DME grid*/
+
+.dme-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.dme-intro{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin:40px 0;
+}
+
+.dme-intro-text{
+    flex:1;
+}
+
+.dme-intro-book img{
+    width: 120px;
+    height:auto;
+    display:block;
+    margin:0 auto 8px auto;
+}
+
+
+@media (max-width: 768px){
+
+    .dme-intro{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .dme-intro-book img{
+        width:180px;
+    }
+
+}
+/* ===== Schede DME con immagine di sfondo ===== */
+
+.scheda-dme {
+    position: relative;
+    overflow: hidden;
+    min-height: 320px;
+    background: var(--inchiostro);
+}
+
+/* sfondo: copre l'intera scheda, qualunque sia la sua altezza */
+.scheda-dme::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--img);
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    opacity: .35;              /* più basso = più scuro */
+    z-index: 0;
+}
+
+.scheda-overlay {
+    position: relative;        /* sta sopra lo sfondo */
+    z-index: 1;
+    padding: 20px;
+}
+
+.scheda-overlay h3,
+.scheda-overlay p,
+.scheda-overlay li {
+    color: #fff;
+    margin-top: 0;
+}
+
+.scheda-overlay h3 {
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.scheda-overlay ul {
+    margin: 12px 0 0;
+    padding-left: 18px;
+}
+
+.container .scheda-overlay a {
+    color: #fff;
+    margin-top: 0;
+}
+
+/* ===== Pagina ADMIs: strumenti ===== */
+
+.adm-intro ul {
+    margin: 12px 0 0;
+    padding-left: 18px;
+}
+
+/* una riga per strumento: immagine a sinistra, testo a destra */
+.strumento {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 32px;
+    align-items: center;
+}
+
+.strumento img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.strumento-testo h3 {
+    font-size: 1.15rem;
+    margin: 0 0 8px;
+}
+
+.strumento-testo p {
+    margin-top: 0;
+}
+
+.strumento-testo p + p {
+    margin-top: 10px;
+}
+
+.strumento-testo ul {
+    margin: 10px 0 0;
+    padding-left: 18px;
+}
+
+/* il click sui link interni (#physical ecc.) non finisce sotto l'intestazione */
+h2[id] {
+    scroll-margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+    .container .strudel-riga,
+    .container .strudel-riga.col-30-70,
+    .container .strudel-riga.col-40-60,
+    .container .strudel-riga.col-60-40,
+    .container .strudel-riga.col-intera,
+    .container .strudel-riga.col-3,
+    {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 14px;
+    }
+}
+
+/* ===== Esempi Strudel: testo + codice ===== */
+
+.container .strudel-riga {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;   /* default 50 / 50 */
+    gap: 32px;
+    align-items: start;
+}
+
+/* proporzioni */
+.container .strudel-riga.col-30-70  { grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) !important; }
+.container .strudel-riga.col-40-60  { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) !important; }
+.container .strudel-riga.col-60-40  { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) !important; }
+.container .strudel-riga.col-intera { grid-template-columns: minmax(0, 1fr) !important; }
+.container .strudel-riga.col-3      { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+
+.container .strudel-riga > * {
+    min-width: 0;
+    width: auto;
+    margin: 0;
+}
+
+.container .strudel-riga iframe {
+    display: block;
+    width: 100%;
+    height: var(--h, 300px);
+    border: 1px solid var(--linea);
+}
+
+/* immagini dentro le righe (pagine di spiegazione, senza iframe) */
+.container .strudel-riga img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* altezze */
+.h-basss { --h: 140px; }
+.h-bassa { --h: 180px; }
+.h-media { --h: 300px; }
+.h-alta  { --h: 450px; }
+
+/* linea di separazione fra un esempio e il successivo */
+.container .strudel-riga + .strudel-riga {
+    border-top: 2px solid var(--linea);
+    padding-top: 24px;
+}
+
+
+/* ===== Riga testo + immagini, sulla stessa riga ===== */
+
+.container .riga-img {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.container .riga-img > p {
+    flex: 2 1 0;
+    min-width: 0;
+    margin: 0;
+    max-width: none;
+}
+
+.container .riga-img > img {
+    flex: 1 1 0;
+    min-width: 0;
+    height: auto;
+    display: block;
+}
+
+/* variante: immagine più grande */
+.container .riga-img.img-grande > img {
+    flex: 3 1 0;
+}
+
+/* variante: immagini tutte alla stessa altezza (la larghezza segue le proporzioni) */
+.container .riga-img.img-pari > img {
+    flex: none;
+    width: auto;
+    height: var(--hi, 500px);
+}
+
+/* ===== Pagina Publications: elenchi ===== */
+
+.pubblicazioni {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pubblicazioni li {
+    max-width: 120ch;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--linea);
+}
+
+.pubblicazioni li:first-child {
+    padding-top: 0;
+}
+
+.pubblicazioni li:last-child {
+    border-bottom: none;
+}
+
+/* ===== MOBILE: tutte le regole di questa sezione, in un solo blocco ===== */
+
+@media (max-width: 768px) {
+
+    /* righe Strudel: una colonna sola */
+    .container .strudel-riga,
+    .container .strudel-riga.col-30-70,
+    .container .strudel-riga.col-40-60,
+    .container .strudel-riga.col-60-40,
+    .container .strudel-riga.col-intera,
+    .container .strudel-riga.col-3 {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 14px;
+    }
+
+    /* righe testo + immagini: testo sopra, immagini sotto */
+    .container .riga-img {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .container .riga-img > p,
+    .container .riga-img > img,
+    .container .riga-img.img-grande > img,
+    .container .riga-img.img-pari > img {
+        flex: none;
+        width: 100%;
+        height: auto;
+    }
+}
+/* Allinea intestazione e immagine alla larghezza dei contenuti */
+.header-container {
+    max-width: 1000px;
+    padding: 0 20px 10px;
+}
+
+.hero {
+    padding: 0 20px;
+}
+
+.hero img {
+    width: 960px;
+}
+header::after {
+    max-width: 960px;
+    margin: 6px auto 0;
+}
+/* Anteprime video (sostituiscono gli iframe) */
+.container .strudel-riga a > img {
+    width: 100%;
+    height: var(--h, 300px);
+    object-fit: cover;
+    border: 1px solid var(--linea);
+}
+.nota-video {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--secondario);
+}
+
+.dropdown-content { background: var(--sfondo); }
+.dropdown-content a:hover { background-color: var(--tenue); }
+.tool-table th { background-color: var(--tenue); }
+.tool-table th,
+.tool-table td { border-bottom-color: var(--linea); }
+.tool-table { border-color: var(--secondario); }
+
+/* Link del piè di pagina */
+footer a {
+    color: var(--accento);
+    text-underline-offset: 3px;
+}
+
+footer a:visited {
+    color: var(--accento);
+}
+
+footer a:hover {
+    color: var(--inchiostro);
+}
+
+footer a:focus-visible {
+    outline: 2px solid var(--accento);
+    outline-offset: 2px;
+}
+
+.footer-privacy a {
+    color: var(--secondario);
+}
+
+.footer-privacy a:hover {
+    color: var(--inchiostro);
+}
