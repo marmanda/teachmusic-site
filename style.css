@@ -6,21 +6,54 @@
 @font-face{font-family:'IBM Plex Sans';font-style:normal;font-display:swap;font-weight:400;src:url('fonts/ibm-plex-sans-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'IBM Plex Sans';font-style:normal;font-display:swap;font-weight:500;src:url('fonts/ibm-plex-sans-latin-ext-500-normal.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'IBM Plex Sans';font-style:normal;font-display:swap;font-weight:500;src:url('fonts/ibm-plex-sans-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{--inchiostro:#eceff3;--secondario:#b4bfcb;--accento:#8fc7ff;--linea:#4a5766;--tenue:#2b3643;--sfondo:#1f2833}
+
+:root {
+  --inchiostro: #303B48;
+  --secondario: #526575;
+  --accento: #5656B5;
+  --linea: #9EB8BD;
+  --tenue: #C9E9DF;
+  --sfondo: #B8D9D8;
+}
 
 /* Reset e tipografia */
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:.875rem;line-height:1.6;color:var(--inchiostro);background-color:var(--sfondo)}
-h1,h2,h3{font-family:Fraunces,Georgia,'Times New Roman',serif;font-weight:600;line-height:1.2;color:var(--inchiostro)}
+h1,h2,h3{font-family: "IBM Plex Sans", Arial, sans-serif;,serif;font-weight:600;line-height:1.2;color:var(--inchiostro)}
 h1{font-size:1.6rem}h2{font-size:1.25rem;margin-bottom:.6rem}h3{font-size:1rem}
 p{margin-top:12px;font-size:.875rem;color:var(--inchiostro);max-width:120ch}
 .container a{color:var(--accento);text-underline-offset:3px}
+h1, h2, h3 {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.hero-testo h1 {
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
 
 /* Header e menu */
 header{background:var(--sfondo);border-bottom:none;padding:20px 0 0}
 .header-container{max-width:1000px;margin:0 auto;padding:0 20px 10px;display:flex;align-items:flex-end;justify-content:space-between}
-.logo{flex-shrink:0}.logo img{width:400px;display:block}
-.logo a{display:block;font-family:Fraunces,Georgia,serif;font-size:1.5rem;font-weight:600;color:var(--inchiostro);text-decoration:none}
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--inchiostro);
+  text-decoration: none;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 header::after{content:'';display:block;height:25px;max-width:960px;margin:6px auto 0;background-image:linear-gradient(to bottom,var(--linea) 1px,transparent 1px);background-size:100% 6px}
 .nav{display:flex;gap:24px}.nav a{padding:6px 0;font-size:.8rem;font-weight:500;color:var(--secondario);text-decoration:none;border-bottom:2px solid transparent}
 .nav a:hover{color:var(--inchiostro)}.nav a.active{color:var(--accento);border-bottom-color:var(--accento)}
@@ -95,6 +128,7 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 .post-lista{list-style:none;margin:0;padding:0}.post-lista li{max-width:120ch;padding:16px 0;border-bottom:1px solid var(--linea)}.post-lista li:first-child{padding-top:0}.post-lista li:last-child{border-bottom:none}.post-lista h3{font-size:1.1rem;margin-top:2px}.post-lista h3 a{color:var(--inchiostro);text-decoration:none}.post-lista h3 a:hover{color:var(--accento)}
 .da-completare{padding:14px 18px;border:2px dashed var(--accento);color:var(--secondario)}.footer-social a{color:var(--secondario)}.footer-social a:hover{color:var(--inchiostro)}
 .evento p{flex:none}.evento p:last-child{flex:1}.evento .data,.evento .luogo{margin-top:0}.evento h3{margin-top:6px}.evento .luogo{margin-top:4px}
+
 /* Mobile: tutte le regole dopo le varianti desktop */
 @media(max-width:768px){
  h1{font-size:1.4rem}h2{font-size:1.15rem}.logo a{font-size:1.35rem}
