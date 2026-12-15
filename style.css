@@ -143,8 +143,8 @@ hr.pentagramma{height:25px;border:none;background-image:linear-gradient(to botto
 
 /* Progetti */
 .project{display:flex;align-items:center;gap:28px;background:var(--tenue);padding:16px 24px}
-.left-col{width:22%;margin-top:0;text-align:center}.left-col img{display:block;width:100%;max-width:150px;height:auto;margin:0 auto;border-radius:10px}
-.right-col{width:78%}.right-col h3,.right-col p{margin-top:0}.right-col p{margin-top:6px}
+.left-col{width:30%;margin-top:0;text-align:center}.left-col img{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:10px}
+.right-col{width:70%}.right-col h3,.right-col p{margin-top:0}.right-col p{margin-top:6px}
 
 /* Schede */
 .tre-colonne{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
