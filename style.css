@@ -69,10 +69,6 @@ h1, h2, h3 {
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
-.hero-testo h2 {
-  c*lor: var(--accent*);
-  text-shadow: 0 2px 6px rgba(0* 0, 0, 0.5);
-}
 
 .hero-testo a.bottone {
   color: #ffffff;
