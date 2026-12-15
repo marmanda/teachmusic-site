@@ -148,7 +148,13 @@ hr.pentagramma{height:25px;border:none;background-image:linear-gradient(to botto
 .scheda h3{margin-top:12px}.scheda p{flex:1}.scheda a{margin-top:12px}
 
 /* Bottoni */
-a.bottone,.container a.bottone{display:inline-block;padding:8px 18px;font-size:.8rem;font-weight:500;color:var(--accento);text-decoration:none;border:1px solid var(--accento);border-radius:3px}
+a.bottone,.container a.bottone
+{display:inline-block;padding:8px 18px;
+  font-size:.8rem;font-weight:500;
+  color:var(--accento);
+  text-decoration:none;
+  border:1px solid var(--accento);
+  border-radius:3px}
 .container a.bottone{margin-top:12px}.container a.bottone:hover,a.bottone:hover{background-color:var(--accento);color:#fff}
 .container .bottoni{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.container .bottoni a.bottone{flex:none;margin-top:0;min-width:200px;text-align:center}
 
