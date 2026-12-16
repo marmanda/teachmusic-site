@@ -224,7 +224,7 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 /* Mobile: tutte le regole dopo le varianti desktop */
 @media(max-width:768px){
  h1{font-size:1.4rem}h2{font-size:1.15rem}.logo a{font-size:1.35rem}
- .header-container{flex-direction:column;gap:20px}.logo img{width:250px}.nav{flex-wrap:wrap;justify-content:center;margin-left:0;gap:15px}
+ .header-container{flex-direction:column;align-items:center;gap:20px}.nav{flex-wrap:wrap;justify-content:center;margin-left:0;gap:15px}
  .intro{flex-direction:column;gap:10px}.intro-titolo,.intro-link{width:100%}
  .libri{flex-wrap:wrap}.libri-testo{flex:none;width:100%}.libro img{height:160px}
  .project{flex-direction:column}.left-col,.right-col{width:100%}
