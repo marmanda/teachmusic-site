@@ -279,3 +279,6 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 
     /* Risorse, strumenti: bottoni allineati in fondo alle schede */
     .strumenti .scheda .riga-bottone { flex: none; margin-top: auto; }
+
+    /* Risorse, video: anteprime intere in formato 16:9 */
+    .video .scheda img { height: auto; aspect-ratio: 16 / 9; }
