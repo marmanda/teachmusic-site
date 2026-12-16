@@ -149,7 +149,7 @@ hr.pentagramma{height:25px;border:none;background-image:linear-gradient(to botto
 
 /* Bottoni */
 a.bottone,.container a.bottone
-{display:inline-block;padding:8px 18px;
+{display:inline-block;text-align:center;padding:8px 18px;
   font-size:.8rem;font-weight:500;
   color:var(--accento);
   text-decoration:none;
@@ -157,6 +157,15 @@ a.bottone,.container a.bottone
   border-radius:3px}
 .container a.bottone{margin-top:12px}.container a.bottone:hover,a.bottone:hover{background-color:var(--accento);color:#fff}
 .container .bottoni{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.container .bottoni a.bottone{flex:none;margin-top:0;min-width:200px;text-align:center}
+/* Riquadro finale "Richiedi informazioni": fondo pieno, testo centrato, bottone in evidenza */
+.project.richiesta{flex-direction:column;align-items:center;gap:0;padding:40px 24px;background:var(--accento);border-radius:10px;text-align:center}
+.richiesta .right-col{width:100%}
+.richiesta h2,.richiesta p{color:#fff}
+.richiesta h2{margin-top:0;font-size:1.6rem}
+.richiesta p{max-width:60ch;margin:12px auto 0;font-size:1rem}
+.container .richiesta a.bottone{margin-top:12px;padding:12px 28px;font-size:1rem;background:#fff;border-color:#fff;color:var(--accento)}
+.container .richiesta a.bottone:hover{background:var(--inchiostro);border-color:var(--inchiostro);color:#fff}
+.container .richiesta a.bottone:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
 /* Tabelle */
 .tool-table{width:100%;border-collapse:collapse;table-layout:fixed;border:2px solid var(--secondario);font-size:.825rem}
