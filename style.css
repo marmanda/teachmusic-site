@@ -282,3 +282,8 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 
     /* Risorse, video: anteprime intere in formato 16:9 */
     .video .scheda img { height: auto; aspect-ratio: 16 / 9; }
+
+    /* Risorse, strumenti: quattro schede su due righe */
+    .tre-colonne.quattro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .quattro .scheda img { height: auto; aspect-ratio: 2.1; }
+    @media (max-width: 768px) { .tre-colonne.quattro { grid-template-columns: 1fr; } }
