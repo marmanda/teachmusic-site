@@ -293,3 +293,4 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     .tre-colonne.team { margin-top: 24px; }
     .team .titoli { font-size: .8rem; color: var(--secondario); }
     .apertura { margin: 0; max-width: 60ch; font-size: 1.25rem; line-height: 1.5; }
+    .team .scheda:last-child:nth-child(odd) { grid-column: 1 / -1; } /* numero dispari: l'ultima scheda occupa tutta la riga */
