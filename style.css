@@ -273,3 +273,9 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 
     /* bottoni da soli nella pagina (fuori dalle schede): centrati */
     main > .riga-bottone { max-width: none; text-align: center; }
+
+    /* riquadro provvisorio al posto di una foto che manca */
+    .foto-segnaposto { display: flex; align-items: center; justify-content: center; height: 200px; border: 2px dashed var(--linea); color: var(--secondario); }
+
+    /* Risorse, strumenti: bottoni allineati in fondo alle schede */
+    .strumenti .scheda .riga-bottone { flex: none; margin-top: auto; }
