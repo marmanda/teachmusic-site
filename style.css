@@ -210,7 +210,7 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
 .intro-associazione h2{font-size:1.35rem;line-height:1.4}.intro-associazione p{max-width:80ch}
 .hero-testo a.bottone{margin-top:4px}.project a.bottone{margin-top:12px}.scheda h3 a{color:inherit;text-decoration:none}.scheda h3 a:hover{color:var(--accento)}
 .eventi .scheda{background:var(--tenue);padding:18px 20px;border-top:3px solid var(--accento)}.evento .data{margin:0;font-weight:500;color:var(--accento)}.evento h3{margin-top:6px}.evento .luogo{margin-top:4px;font-size:.8rem;color:var(--secondario)}
-.categoria{margin:12px 0 0;font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--secondario)}.scheda .categoria+h3{margin-top:4px}
+.categoria{margin:12px 0 0;font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--secondario)}.scheda .categoria{flex:none}.scheda .categoria+h3{margin-top:4px}
 .post-lista{list-style:none;margin:0;padding:0}.post-lista li{max-width:120ch;padding:16px 0;border-bottom:1px solid var(--linea)}.post-lista li:first-child{padding-top:0}.post-lista li:last-child{border-bottom:none}.post-lista h3{font-size:1.1rem;margin-top:2px}.post-lista h3 a{color:var(--inchiostro);text-decoration:none}.post-lista h3 a:hover{color:var(--accento)}
 .da-completare{padding:14px 18px;border:2px dashed var(--accento);color:var(--secondario)}.footer-social a{color:var(--secondario)}.footer-social a:hover{color:var(--inchiostro)}
 .evento p{flex:none}.evento p:last-child{flex:1}.evento .data,.evento .luogo{margin-top:0}.evento h3{margin-top:6px}.evento .luogo{margin-top:4px}
@@ -229,10 +229,17 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
  .hero-testo h1{font-size:1.9rem}.hero-testo h2{font-size:1.05rem}
  .strumento{grid-template-columns:1fr}
 }
-  /* locandine e loghi interi, senza ritaglio */
-    .scheda.sede img { height: auto; object-fit: contain; background: transparent; }
+  /* locandine: stessa cornice 4:5 per tutte (1080x1350 px), immagine sempre intera */
+    .scheda.sede img { height: auto; aspect-ratio: 4 / 5; object-fit: contain; background: var(--sfondo); }
     .scheda.sede .luogo { flex: none; margin: 4px 0 8px; font-size: 0.8rem; opacity: .75; }
-    .scheda.sede .partecipanti { flex: none; margin-top: 8px; font-weight: 500; }
+    .scheda .partecipanti { flex: none; margin-top: 8px; font-weight: 500; }
+
+    /* schede sedi: immagine, titolo, luogo, testo e ultima riga allineati tra le schede vicine */
+    .tre-colonne.sedi { row-gap: 0; }
+    .sedi .scheda { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-items: start; margin-bottom: 32px; }
+    .sedi .scheda .partecipanti, .sedi .scheda .riga-bottone { align-self: center; margin: 12px 0 0; }
+    .sedi .riga-bottone { text-align: center; }
+    .container .sedi .riga-bottone a.bottone { margin-top: 0; }
 
     /* numeri del progetto: schede che si adattano alla larghezza (4 + 3 su desktop) */
     .tre-colonne.numeri { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
