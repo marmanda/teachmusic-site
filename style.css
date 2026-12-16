@@ -229,3 +229,17 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
  .hero-testo h1{font-size:1.9rem}.hero-testo h2{font-size:1.05rem}
  .strumento{grid-template-columns:1fr}
 }
+  /* locandine e loghi interi, senza ritaglio */
+    .scheda.sede img { height: auto; object-fit: contain; background: transparent; }
+    .scheda.sede .luogo { flex: none; margin: 4px 0 8px; font-size: 0.8rem; opacity: .75; }
+    .scheda.sede .partecipanti { flex: none; margin-top: 8px; font-weight: 500; }
+
+    /* numeri del progetto: schede che si adattano alla larghezza (4 + 3 su desktop) */
+    .tre-colonne.numeri { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .numeri .scheda { text-align: left; }
+    .numeri h3 { margin: 0; font-size: 2.2rem; line-height: 1.1; }
+    .numeri p { margin: 6px 0 0; flex: none; }
+
+    /* un po' d'aria attorno a elenchi e sottotitoli */
+    main ul { margin: 8px 0 16px; }
+    main section > h3 { margin-top: 24px; }
