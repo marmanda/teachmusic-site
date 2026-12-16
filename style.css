@@ -258,3 +258,15 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     /* un po' d'aria attorno a elenchi e sottotitoli */
     main ul { margin: 8px 0 16px; }
     main section > h3 { margin-top: 24px; }
+
+    /* Risorse, pubblicazioni: due libri affiancati, copertina a sinistra e testo a destra */
+    .due-libri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    .scheda.libro-scheda { flex-direction: row; align-items: center; gap: 20px; }
+    .libro-scheda > a { flex: none; margin: 0; }
+    .libro-scheda > div { flex: 1; min-width: 0; }
+    .scheda.libro-scheda img { width: 150px; height: auto; }
+    .libro-scheda h3 { margin-top: 0; }
+    .libro-scheda .riga-bottone { text-align: left; }
+    .libro-scheda .riga-bottone a.bottone { margin-top: 0; }
+    @media (max-width: 768px) { .due-libri { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { .scheda.libro-scheda img { width: 110px; } }
