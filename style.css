@@ -270,3 +270,6 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     .libro-scheda .riga-bottone a.bottone { margin-top: 0; }
     @media (max-width: 768px) { .due-libri { grid-template-columns: 1fr; } }
     @media (max-width: 480px) { .scheda.libro-scheda img { width: 110px; } }
+
+    /* bottoni da soli nella pagina (fuori dalle schede): centrati */
+    main > .riga-bottone { max-width: none; text-align: center; }
