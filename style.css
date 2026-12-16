@@ -157,6 +157,12 @@ a.bottone,.container a.bottone
   border-radius:3px}
 .container a.bottone{margin-top:12px}.container a.bottone:hover,a.bottone:hover{background-color:var(--accento);color:#fff}
 .container .bottoni{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.container .bottoni a.bottone{flex:none;margin-top:0;min-width:200px;text-align:center}
+/* MusicEd Lab, "A chi si rivolge?": titolo sopra, tre gruppi affiancati */
+.project.destinatari{flex-direction:column;align-items:stretch;gap:12px}
+.destinatari h2,.destinatari h3,.destinatari .tre-colonne{margin:0}
+.destinatari .tre-colonne{row-gap:14px}
+.destinatari p{margin:4px 0 0}
+
 /* Riquadro finale "Richiedi informazioni": fondo pieno, testo centrato, bottone in evidenza */
 .project.richiesta{flex-direction:column;align-items:center;gap:0;padding:40px 24px;background:var(--accento);border-radius:10px;text-align:center}
 .richiesta .right-col{width:100%}
@@ -237,8 +243,10 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     /* schede sedi: immagine, titolo, luogo, testo e ultima riga allineati tra le schede vicine */
     .tre-colonne.sedi { row-gap: 0; }
     .sedi .scheda { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-items: start; margin-bottom: 32px; }
+    .sedi.con-data .scheda { grid-row: span 6; } /* una riga in più per la data */
+    .sedi.con-data .data { margin-top: 12px; }
     .sedi .scheda .partecipanti, .sedi .scheda .riga-bottone { align-self: center; margin: 12px 0 0; }
-    .sedi .riga-bottone { text-align: center; }
+    .scheda .riga-bottone { text-align: center; }
     .container .sedi .riga-bottone a.bottone { margin-top: 0; }
 
     /* numeri del progetto: schede che si adattano alla larghezza (4 + 3 su desktop) */
