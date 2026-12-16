@@ -287,3 +287,9 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     .tre-colonne.quattro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .quattro .scheda img { height: auto; aspect-ratio: 2.1; }
     @media (max-width: 768px) { .tre-colonne.quattro { grid-template-columns: 1fr; } }
+
+    /* Chi siamo: presidente con foto, schede del team */
+    .presidente .left-col img { max-width: 260px; aspect-ratio: 4 / 5; object-fit: cover; }
+    .tre-colonne.team { margin-top: 24px; }
+    .team .titoli { font-size: .8rem; color: var(--secondario); }
+    .apertura { margin: 0; max-width: 60ch; font-size: 1.25rem; line-height: 1.5; }
