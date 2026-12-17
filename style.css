@@ -315,3 +315,6 @@ footer a,footer a:visited{color:var(--accento);text-underline-offset:3px}footer 
     .container .richiesta .riga-email { margin-top: 18px; }
     .container .richiesta a.email { color: #fff; font-size: 1.3rem; text-underline-offset: 5px; }
     .container .richiesta a.email:hover { color: var(--tenue); }
+
+    /* testo più robusto: peso medio del carattere IBM Plex Sans */
+    body, p { font-weight: 500; }
