@@ -18,7 +18,7 @@
 
 /* Reset e tipografia */
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:.875rem;line-height:1.6;color:var(--inchiostro);background-color:var(--sfondo)}
+body{font-family:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;font-size:1rem;line-height:1.6;color:var(--inchiostro);background-color:var(--sfondo)}
 h1,h2,h3 {
   font-family: "IBM Plex Sans", Arial, sans-serif;
   font-weight: 600;
@@ -26,7 +26,7 @@ h1,h2,h3 {
   color: var(--inchiostro);
 }
 h1{font-size:1.6rem}h2{font-size:1.25rem;margin-bottom:.6rem}h3{font-size:1rem}
-p{margin-top:12px;font-size:.875rem;color:var(--inchiostro);max-width:120ch}
+p{margin-top:12px;font-size:1rem;color:var(--inchiostro);max-width:120ch}
 .container a{color:var(--accento);text-underline-offset:3px}
 h1, h2, h3 {
   font-weight: 500;
